@@ -3,7 +3,9 @@
 2. Open your project in your IDE.
 3. Make a folder called "include" or anything else.
 4. 
+
     a. Check if you have to add an include directory in your IDE.
+
     b. If yes, then add the folder you created.
 5. In the C++ file you are adding it to, write `#include "cutelog.h"` on the top.
 6. Write the function `cuteLogExample()` in the `int main` function.
@@ -20,5 +22,5 @@
 5. You are now done. Start logging on your own.
 
 # Light Mode (Not Done.).
-Wait till Version 2 for this feature.
+Wait till Version 3 for this feature.
 
