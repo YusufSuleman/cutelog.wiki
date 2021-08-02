@@ -1,5 +1,5 @@
 # Running The Example Log
-1. Click "Code" on the main repo page (This one.).
+1. Click "Code" on the main repo page.
 2. Open your project in your IDE.
 3. Make a folder called "include" or anything else.
 4. 
@@ -15,7 +15,7 @@
 # Logging
 1. Write `error("Wiki");` To log an Error that says "Wiki".
 2. Change it by editing "Wiki" to anything, you want.
-3. Version 1 does not support multiline Errors.
+3. Version 1 does not support multiline Errors but Version 2 does with using `errorMultiline();`, `infoMultiline();` or `warningMultiline();`, below normal log function.
 4. Now write `info("Info");` or `warning("Warning");` to log an Info or Warning in the log.
 5. You are now done. Start logging on your own.
 
